@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Privacy Policy — CTROPT</title>
+<meta name="description" content="The privacy policy for CTROPT, the on-device Memory Combo finance optimizer." />
+<style>
+  :root {
+    --bg: #0b0d12;
+    --surface: #141821;
+    --surface-2: #1b2030;
+    --border: #262c3d;
+    --text: #e7ecf3;
+    --muted: #97a2b6;
+    --accent: #6ea8ff;
+    --accent-2: #9b8cff;
+  }
+  * { box-sizing: border-box; }
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    line-height: 1.7;
+    -webkit-font-smoothing: antialiased;
+  }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  .container {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 48px 24px 96px;
+  }
+  header {
+    padding: 24px 0 16px;
+    border-bottom: 1px solid var(--border);
+    margin-bottom: 32px;
+  }
+  .badge {
+    display: inline-block;
+    padding: 5px 10px;
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    font-size: 11px;
+    color: var(--muted);
+    background: var(--surface);
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+  }
+  h1 {
+    font-size: 32px;
+    line-height: 1.2;
+    margin: 12px 0 6px;
+    letter-spacing: -0.02em;
+  }
+  h2 {
+    font-size: 20px;
+    margin: 36px 0 10px;
+    color: #f0f3f9;
+    letter-spacing: -0.01em;
+  }
+  h3 {
+    font-size: 16px;
+    margin: 24px 0 6px;
+    color: #f0f3f9;
+  }
+  p, li { color: var(--muted); }
+  p strong, li strong { color: var(--text); font-weight: 600; }
+  ul { padding-left: 22px; }
+  li { margin: 6px 0; }
+  .meta {
+    color: var(--muted);
+    font-size: 13px;
+  }
+  .callout {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-left: 3px solid var(--accent);
+    border-radius: 12px;
+    padding: 16px 20px;
+    margin: 20px 0;
+  }
+  .callout p { margin: 0; color: var(--text); }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 16px 0 24px;
+    font-size: 14px;
+  }
+  th, td {
+    text-align: left;
+    padding: 10px 12px;
+    border-bottom: 1px solid var(--border);
+    vertical-align: top;
+  }
+  th { color: var(--text); font-weight: 600; background: var(--surface); }
+  td { color: var(--muted); }
+  code {
+    background: var(--surface-2);
+    border: 1px solid var(--border);
+    padding: 1px 6px;
+    border-radius: 6px;
+    font-size: 13px;
+    color: var(--text);
+  }
+  footer {
+    margin-top: 64px;
+    padding-top: 24px;
+    border-top: 1px solid var(--border);
+    color: var(--muted);
+    font-size: 13px;
+    text-align: center;
+  }
+  .toc {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 16px 20px;
+    margin: 16px 0 32px;
+  }
+  .toc ol { margin: 8px 0 0; padding-left: 20px; }
+  .toc a { color: var(--accent); }
+</style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <span class="badge">Privacy Policy</span>
+      <h1>CTROPT — Privacy Policy</h1>
+      <p class="meta">Effective: July 4, 2026 &middot; <a href="index.html">Back to overview</a></p>
+    </header>
+
+    <div class="callout">
+      <p><strong>Short version:</strong> CTROPT is built to keep your financial data on your device. We do not operate servers, we do not track you across apps, and we do not sell anything. Your transactions, training data, receipts, and snapshots live in the app's local sandbox and only leave your phone when you explicitly export them.</p>
+    </div>
+
+    <nav class="toc">
+      <strong>Contents</strong>
+      <ol>
+        <li><a href="#scope">Scope of this policy</a></li>
+        <li><a href="#collect">What we collect (and what we don't)</a></li>
+        <li><a href="#permissions">Permissions and why we ask</a></li>
+        <li><a href="#data-use">How your data is used</a></li>
+        <li><a href="#storage">Where your data is stored</a></li>
+        <li><a href="#sharing">When data leaves your device</a></li>
+        <li><a href="#retention">Retention and deletion</a></li>
+        <li><a href="#rights">Your rights and choices</a></li>
+        <li><a href="#children">Children's privacy</a></li>
+        <li><a href="#changes">Changes to this policy</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ol>
+    </nav>
+
+    <h2 id="scope">1. Scope of this policy</h2>
+    <p>This policy applies to CTROPT, the iOS application published under the bundle identifier configured in the app's Info.plist (the "App"). It covers the App's behavior on iPhone and iPad. It does not cover any third-party websites, services, or applications that you may reach by tapping a link from inside the App.</p>
+
+    <h2 id="collect">2. What we collect (and what we don't)</h2>
+    <p>CTROPT does not collect personal data on a server, because CTROPT does not run a server. The App's privacy manifest (<code>PrivacyInfo.xcprivacy</code>) declares:</p>
+    <ul>
+      <li><strong>Tracking:</strong> <code>NSPrivacyTracking = false</code>. No tracking domains are declared.</li>
+      <li><strong>Data collected from the device:</strong> the <code>NSPrivacyCollectedDataTypes</code> array is empty.</li>
+      <li><strong>Required-reason APIs:</strong> only four system APIs are accessed, and only for the reasons Apple's privacy manifest requires: <code>NSPrivacyAccessedAPICategoryUserDefaults</code> (CA92.1), <code>NSPrivacyAccessedAPICategoryFileTimestamp</code> (C617.1), <code>NSPrivacyAccessedAPICategoryDiskSpace</code> (E174.1), and <code>NSPrivacyAccessedAPICategorySystemBootTime</code> (35F9.1). These are used to persist app preferences, manage local files, check available storage, and schedule background-friendly tasks.</li>
+    </ul>
+    <p>The information listed below stays <em>on your device</em>:</p>
+    <table>
+      <thead>
+        <tr><th>Data</th><th>Where it lives</th><th>Purpose</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Memory Combos (names, categories, budgets, tags, notes)</td>
+          <td>App sandbox (local storage)</td>
+          <td>Core feature: grouping recurring transactions for you</td>
+        </tr>
+        <tr>
+          <td>Transactions you enter or import</td>
+          <td>App sandbox (local storage)</td>
+          <td>Powering combo matching, optimization, and insights</td>
+        </tr>
+        <tr>
+          <td>On-device model training data</td>
+          <td>App sandbox (local storage)</td>
+          <td>Improving your personal confidence scores over time</td>
+        </tr>
+        <tr>
+          <td>Snapshots and exports</td>
+          <td>App sandbox or the Photos library (only if you tap Save)</td>
+          <td>Backups and sharing you initiate</td>
+        </tr>
+        <tr>
+          <td>Receipt / statement images you attach</td>
+          <td>App sandbox; optionally Photos library</td>
+          <td>Visual reference attached to a transaction or combo</td>
+        </tr>
+        <tr>
+          <td>App preferences (theme, lock toggle)</td>
+          <td>UserDefaults inside the app sandbox</td>
+          <td>Remembering your settings between launches</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h2 id="permissions">3. Permissions and why we ask</h2>
+    <p>iOS requires apps to declare a usage description for each sensitive permission. CTROPT only requests a permission at the moment you use the feature that needs it. You can decline or revoke any of these in iOS Settings.</p>
+    <table>
+      <thead>
+        <tr><th>Permission</th><th>When we ask</th><th>Why</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Face ID (<code>NSFaceIDUsageDescription</code>)</td>
+          <td>When you enable the lock screen in Settings</td>
+          <td>Unlock the financial dashboard so it isn't accessible if someone else picks up your phone.</td>
+        </tr>
+        <tr>
+          <td>Camera (<code>NSCameraUsageDescription</code>)</td>
+          <td>When you tap "Scan receipt"</td>
+          <td>Capture a paper receipt or invoice and attach it to the matching transaction or combo.</td>
+        </tr>
+        <tr>
+          <td>Photo Library (read, <code>NSPhotoLibraryUsageDescription</code>)</td>
+          <td>When you tap "Attach from Photos" on a transaction, combo, or statement import</td>
+          <td>Attach an existing photo (e.g. a screenshot of a bank transaction) to a Memory Combo.</td>
+        </tr>
+        <tr>
+          <td>Photo Library (write, <code>NSPhotoLibraryAddUsageDescription</code>)</td>
+          <td>When you tap "Save to Photos" on an exported chart or snapshot</td>
+          <td>Save a generated Combo report or analytics chart so you can share it outside the App.</td>
+        </tr>
+      </tbody>
+    </table>
+    <p>The App does not declare any background modes (<code>UIBackgroundModes</code> is empty). It does not run in the background to collect data.</p>
+
+    <h2 id="data-use">4. How your data is used</h2>
+    <p>All processing happens locally on your device:</p>
+    <ul>
+      <li><strong>Combo matching.</strong> New transactions are scored against the Memory Combos you have trained, using a heuristic model and an on-device ML model.</li>
+      <li><strong>Optimization suggestions.</strong> The optimizer looks at your combo budgets, spending trends, and recurring merchants to recommend re-balances.</li>
+      <li><strong>Insights &amp; charts.</strong> Local aggregations drive the dashboard, monthly series, and category breakdowns.</li>
+      <li><strong>On-device training.</strong> If you choose to improve a combo's accuracy, the training examples are stored locally and the model is updated on your device.</li>
+    </ul>
+    <p>We do not use your data for advertising. We do not profile you. We do not feed your transactions into any third-party service.</p>
+
+    <h2 id="storage">5. Where your data is stored</h2>
+    <ul>
+      <li><strong>App sandbox.</strong> Combos, transactions, training data, and snapshots are written to the App's local sandbox directory. Other apps cannot read them.</li>
+      <li><strong>iCloud backup (optional).</strong> If you have iCloud Backup enabled for the device, iOS may include the App's sandbox in that backup. Backups are encrypted by Apple and protected by your Apple ID credentials.</li>
+      <li><strong>Face ID data.</strong> We never see your biometric data. Apple's LocalAuthentication framework handles authentication on-device and returns only a success/failure to the App.</li>
+      <li><strong>Photos library.</strong> Only the photos you explicitly attach or save go to or from your library. The App does not enumerate your full library.</li>
+    </ul>
+
+    <h2 id="sharing">6. When data leaves your device</h2>
+    <p>The only times data leaves your device are the ones you trigger yourself:</p>
+    <ul>
+      <li>You tap <strong>Export</strong> on a snapshot, chart, or statement. The resulting file is written to a location you choose (Files, share sheet, or Photos).</li>
+      <li>You save a chart to <strong>Photos</strong>.</li>
+      <li>iCloud Backup, if enabled at the OS level, includes the App's sandbox as part of the device backup.</li>
+    </ul>
+    <p>We do not transmit your data to our servers because we do not operate servers for the App. There is no analytics SDK, no crash reporter that ships your data, and no third-party tracking pixel.</p>
+
+    <h2 id="retention">7. Retention and deletion</h2>
+    <ul>
+      <li>Your data is retained for as long as the App is installed and you keep it.</li>
+      <li>Deleting a combo, transaction, snapshot, or receipt attachment removes it from the App's sandbox immediately.</li>
+      <li>Uninstalling the App removes its sandbox entirely. Any iCloud backup made before that point remains in your iCloud account until you delete it from iCloud settings.</li>
+      <li>You can wipe all App data from the Settings screen (if available) or by uninstalling the App.</li>
+    </ul>
+
+    <h2 id="rights">8. Your rights and choices</h2>
+    <p>Because CTROPT does not collect data on a server, there is nothing for us to export, correct, or delete on your behalf — your data is already in your hands. You can:</p>
+    <ul>
+      <li><strong>Access &amp; export.</strong> Use the App's export feature to produce a snapshot, CSV, or PDF of your data.</li>
+      <li><strong>Edit or delete.</strong> Edit or delete any combo, transaction, snapshot, or attachment directly in the App.</li>
+      <li><strong>Revoke permissions.</strong> Go to <em>iOS Settings → Privacy &amp; Security</em> to revoke Face ID, Camera, or Photos access at any time.</li>
+      <li><strong>Disable lock.</strong> Turn the Face ID lock off in the App's Settings.</li>
+      <li><strong>Uninstall.</strong> Remove the App to wipe its local sandbox.</li>
+    </ul>
+    <p>If you are in the European Economic Area, the United Kingdom, California, or any other jurisdiction with rights over personal data, those rights are satisfied by the controls above because the App does not process your personal data on any server we control.</p>
+
+    <h2 id="children">9. Children's privacy</h2>
+    <p>CTROPT is not directed at children under 13 (or under the age defined by your local law as a child). We do not knowingly collect personal data from children. Because the App does not collect data on a server, no such data is held by us.</p>
+
+    <h2 id="changes">10. Changes to this policy</h2>
+    <p>If we change this policy — for example, to add a new optional feature that uses a new permission — we will update the "Effective" date at the top and, where the change is material, surface a notice inside the App on the next launch.</p>
+
+    <h2 id="contact">11. Contact</h2>
+    <p>If you have questions about this policy or the App's privacy practices, please contact us through the support channel listed on the App's App Store listing.</p>
+
+    <footer>
+      <p>CTROPT &middot; Privacy Policy &middot; <a href="index.html">Back to overview</a></p>
+    </footer>
+  </div>
+</body>
+</html>

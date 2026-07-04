@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>CTROPT — Memory Combo Optimizer</title>
+<meta name="description" content="CTROPT is a private, on-device finance optimizer that groups your recurring transactions into Memory Combos for smarter budgeting." />
+<style>
+  :root {
+    --bg: #0b0d12;
+    --surface: #141821;
+    --surface-2: #1b2030;
+    --border: #262c3d;
+    --text: #e7ecf3;
+    --muted: #97a2b6;
+    --accent: #6ea8ff;
+    --accent-2: #9b8cff;
+    --good: #4ade80;
+  }
+  * { box-sizing: border-box; }
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  .container {
+    max-width: 880px;
+    margin: 0 auto;
+    padding: 48px 24px 96px;
+  }
+  header {
+    text-align: center;
+    padding: 32px 0 16px;
+  }
+  .badge {
+    display: inline-block;
+    padding: 6px 12px;
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    font-size: 12px;
+    color: var(--muted);
+    background: var(--surface);
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+  }
+  h1 {
+    font-size: 40px;
+    line-height: 1.15;
+    margin: 16px 0 12px;
+    letter-spacing: -0.02em;
+  }
+  h2 {
+    font-size: 22px;
+    margin: 40px 0 12px;
+    letter-spacing: -0.01em;
+  }
+  .subtitle {
+    color: var(--muted);
+    font-size: 18px;
+    margin: 0 auto;
+    max-width: 640px;
+  }
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 24px;
+    margin: 16px 0;
+  }
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 16px;
+    margin-top: 24px;
+  }
+  .feature h3 {
+    margin: 0 0 6px;
+    font-size: 16px;
+  }
+  .feature p {
+    margin: 0;
+    color: var(--muted);
+    font-size: 14px;
+  }
+  .pill {
+    display: inline-block;
+    padding: 3px 10px;
+    border-radius: 999px;
+    font-size: 12px;
+    background: var(--surface-2);
+    color: var(--muted);
+    border: 1px solid var(--border);
+  }
+  ul { padding-left: 20px; }
+  li { margin: 6px 0; color: var(--muted); }
+  footer {
+    margin-top: 64px;
+    padding-top: 24px;
+    border-top: 1px solid var(--border);
+    color: var(--muted);
+    font-size: 13px;
+    text-align: center;
+  }
+  .cta {
+    display: inline-block;
+    margin-top: 24px;
+    padding: 12px 20px;
+    border-radius: 12px;
+    background: linear-gradient(135deg, var(--accent), var(--accent-2));
+    color: #0b0d12;
+    font-weight: 600;
+  }
+  .cta:hover { text-decoration: none; opacity: 0.92; }
+  .meta {
+    color: var(--muted);
+    font-size: 13px;
+    margin-top: 8px;
+  }
+</style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <span class="badge">iOS · On-device finance</span>
+      <h1>CTROPT</h1>
+      <p class="subtitle">A private expense optimizer that learns how your money actually moves — by grouping recurring transactions into <strong>Memory Combos</strong> you control.</p>
+      <a class="cta" href="privacy.html">Read the Privacy Policy</a>
+      <p class="meta">Last updated · July 4, 2026</p>
+    </header>
+
+    <section class="card">
+      <h2>What CTROPT does</h2>
+      <p>
+        CTROPT is a personal finance companion built around a simple idea: instead of forcing every transaction into rigid categories, you teach the app the <em>combos</em> of merchants, amounts, and timing that matter to you. The optimizer then watches new transactions, ranks each one against your trained combos, and surfaces optimization suggestions — where to trim, what to re-balance, and which subscriptions you may have forgotten about.
+      </p>
+      <p>
+        Everything happens on your device. Your transactions, your training data, your confidence scores never leave the iPhone.
+      </p>
+    </section>
+
+    <section>
+      <h2>Core capabilities</h2>
+      <div class="grid">
+        <div class="card feature">
+          <h3>Memory Combos</h3>
+          <p>Group recurring merchants (groceries + fuel + subscriptions) into named combos with budgets, tags, and notes.</p>
+        </div>
+        <div class="card feature">
+          <h3>On-device confidence</h3>
+          <p>A local heuristic + ML model ranks every transaction against your combos. Training data stays on your phone.</p>
+        </div>
+        <div class="card feature">
+          <h3>Snapshots &amp; import</h3>
+          <p>Import bank statements or photos of receipts. Snapshot your budget state for later review — exported locally.</p>
+        </div>
+        <div class="card feature">
+          <h3>Face ID lock</h3>
+          <p>The dashboard is protected with Face ID. Your financial data stays sealed when someone else picks up the phone.</p>
+        </div>
+        <div class="card feature">
+          <h3>Receipt attachments</h3>
+          <p>Snap a photo or attach one from your library. Images stay in your local storage unless you choose to export.</p>
+        </div>
+        <div class="card feature">
+          <h3>No accounts, no servers</h3>
+          <p>No sign-up. No remote sync. Your data lives in the app's local sandbox and in your iCloud backup (if you enable it).</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Privacy at a glance</h2>
+      <ul>
+        <li><strong>No tracking.</strong> The app declares <code>NSPrivacyTracking = false</code> and uses no tracking domains.</li>
+        <li><strong>No third-party analytics.</strong> No usage events are sent off-device.</li>
+        <li><strong>No background networking.</strong> The app declares an empty <code>UIBackgroundModes</code> list.</li>
+        <li><strong>Permissions are scoped.</strong> Face ID, Camera, and Photos access are requested only when you use the feature that needs them.</li>
+        <li><strong>You export, you share.</strong> Snapshots and reports are written only when you explicitly export them.</li>
+      </ul>
+      <p style="margin-top:16px">
+        For the full breakdown — what data we collect, how Face ID and Photos are used, and your rights — read the
+        <a href="privacy.html">Privacy Policy</a>.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>Technical footprint</h2>
+      <p>Declared system capabilities the app relies on:</p>
+      <p>
+        <span class="pill">NSPhotoLibraryUsageDescription</span>
+        <span class="pill">NSPhotoLibraryAddUsageDescription</span>
+        <span class="pill">NSFaceIDUsageDescription</span>
+        <span class="pill">NSCameraUsageDescription</span>
+      </p>
+      <p class="meta">
+        Each of these prompts is shown only when you tap the matching action (attach a photo, scan a receipt, save an export, unlock the dashboard). You can revoke any of them in iOS Settings at any time.
+      </p>
+    </section>
+
+    <footer>
+      <p>CTROPT &middot; Built for people who want their money to be a little less chaotic.</p>
+      <p><a href="privacy.html">Privacy Policy</a></p>
+    </footer>
+  </div>
+</body>
+</html>
